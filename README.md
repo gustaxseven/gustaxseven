@@ -17,7 +17,7 @@ Building reliable backend systems with clean architecture and scalable solutions
 
 ##  <h2 align="center">🚀 About Me </h2>
 
-<img align="right" src="./assets/astro-removebg-preview.png" width="280" alt="Developer Illustration"/>
+<img align="right" src="./assets/about-animation.gif" width="280" alt="Animated illustration for the About section"/>
 
 **Shaddy**, Here  — a final-year Computer Engineering student focused on backend development.
 
