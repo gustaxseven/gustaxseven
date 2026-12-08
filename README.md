@@ -17,7 +17,7 @@ Building reliable backend systems with clean architecture and scalable solutions
 
 ##  <h2 align="center">🚀 About Me </h2>
 
-<img align="right" src="./assets/about-animation.gif?v=2" width="280" alt="Animated illustration for the About section"/>
+<img align="right" src="https://raw.githubusercontent.com/gustaxseven/gustaxseven/main/assets/about-animation.gif?v=2" width="280" alt="Animated illustration for the About section"/>
 
 **Shaddy**, Here  — a final-year Computer Engineering student focused on backend development.
 
