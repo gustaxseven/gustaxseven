@@ -14,15 +14,13 @@ permissions:
 jobs:
   generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 20
     steps:
       - name: Generate Pac-Man contribution graph
-        uses: Platane/snk@v3.5.0
+        uses: abozanona/pacman-contribution-graph@main
         with:
           github_user_name: gustaxseven
-          outputs: |
-            dist/pacman-contribution-graph.svg?palette=github
-            dist/pacman-contribution-graph-dark.svg?palette=github-dark
+          games: pacman
       - name: Publish generated SVGs
         uses: crazy-max/ghaction-github-pages@v5.1.0
         with:
