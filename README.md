@@ -15,7 +15,7 @@ Building reliable backend systems with clean architecture and scalable solutions
 </p>
 
 
-##  <h2 align="center">🚀 About Me </h2>
+<h2 align="center"><img src="./assets/about-me-icon.png" alt="Black-and-white pixel-art icon" height="32" align="top" /> About Me</h2>
 
 <img align="right" hspace="0" src="./assets/about-eye-transparent.png" width="280" alt="Black-and-white halftone eye illustration"/>
 
