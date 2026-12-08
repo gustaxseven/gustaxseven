@@ -1,0 +1,9 @@
+{
+  "name": "gustaxseven-profile-graphs",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Generate the GitHub profile Pac-Man contribution graph.",
+  "dependencies": {
+    "pacman-contribution-graph": "5.5.2"
+  }
+}

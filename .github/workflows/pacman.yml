@@ -16,11 +16,19 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      - name: Generate Pac-Man contribution graph
-        uses: abozanona/pacman-contribution-graph@main
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
         with:
-          github_user_name: gustaxseven
-          games: pacman
+          node-version: '22'
+          cache: npm
+      - name: Install generator
+        run: npm ci --no-audit --no-fund
+      - name: Generate and validate Pac-Man contribution graphs
+        run: |
+          python3 scripts/read-contributions.py > "$RUNNER_TEMP/contribution-days.json"
+          node scripts/generate-pacman.mjs "$RUNNER_TEMP/contribution-days.json"
       - name: Publish generated SVGs
         uses: crazy-max/ghaction-github-pages@v5.1.0
         with:
