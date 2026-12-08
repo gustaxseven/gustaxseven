@@ -28,7 +28,7 @@ const number = value => new Intl.NumberFormat('pt-BR').format(value);
 const svg = `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1560" height="700" viewBox="0 0 1560 700" role="img" aria-labelledby="title desc">
   <title id="title">Estatísticas do GitHub de gustaxseven</title>
-  <desc id="desc">${number(contributions)} contribuições nos últimos 12 meses, ${number(stats.public_repos)} repositórios públicos, ${number(stats.stars)} estrelas e ${number(stats.followers)} seguidores. Dados consultados em ${dateLabel}.</desc>
+  <desc id="desc">${number(contributions)} contribuições nos últimos 12 meses, ${number(stats.public_repos)} repositórios públicos, ${number(stats.stars)} estrelas e ${number(stats.followers)} ${stats.followers === 1 ? 'seguidor' : 'seguidores'}. Dados consultados em ${dateLabel}.</desc>
   <defs>
     <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4f1eb"/><stop offset=".5" stop-color="#888785"/><stop offset="1" stop-color="#e6e3de"/></linearGradient>
     <linearGradient id="surface" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101011"/><stop offset=".58" stop-color="#080809"/><stop offset="1" stop-color="#111112"/></linearGradient>
