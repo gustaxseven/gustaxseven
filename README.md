@@ -2,7 +2,7 @@
   <img src="./assets/banner.gif" alt="Full-width black-and-white animated banner with square corners" width="100%">
 </p>
 
-<h1 align="center">Hi 👋, Imma Shady</h1>
+<h1 align="center">Hi 👋, Seven</h1>
 
 <h3 align="center">Backend Developer</h3>
 
