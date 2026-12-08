@@ -85,11 +85,7 @@ My goal is simple: write clean code, build reliable software, and grow into a so
 <h2 align="center">⌘ Contribution Activity</h2>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gustaxseven/gustaxseven/output/contribution-calendar-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gustaxseven/gustaxseven/output/contribution-calendar-light.svg">
-    <img src="https://raw.githubusercontent.com/gustaxseven/gustaxseven/output/contribution-calendar-light.svg" alt="GitHub contribution calendar for gustaxseven" width="100%" />
-  </picture>
+  <img src="https://isometric-contributions-spectrewolf8.onrender.com/api/graph?username=gustaxseven&theme=halloween&stats=true" alt="Isometric contribution graph for gustaxseven" width="100%" />
 </p>
 
 <p align="center">
