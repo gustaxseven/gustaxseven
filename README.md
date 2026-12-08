@@ -29,7 +29,7 @@ My goal is simple: write clean code, build reliable software, and grow into a so
 
 <br clear="right"/>
 
- <h2 align="center">🤝 Connect</h2>
+ <h2 align="center"><img src="./assets/connect-icon.png" alt="Handshaking hands" height="32" align="top" /> Connect</h2>
 
 <p align="center">
   <a href="https://github.com/midnightshady">
