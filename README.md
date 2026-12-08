@@ -45,7 +45,7 @@ My goal is simple: write clean code, build reliable software, and grow into a so
   </a>
 </p>
 
-<h2 align="center"><img src="./assets/retro-computer.png" alt="Retro computer" height="32" /> Tech Stack</h2>
+<h2 align="center"><img src="./assets/retro-computer.png" alt="Retro computer" height="32" align="middle" /> Tech Stack</h2>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,mysql,docker,git,github,vscode,html,css,c,aws" />
