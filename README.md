@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.gif" alt="Banner animado preto e branco com cantos arredondados" width="100%">
+  <img src="./assets/banner.gif" alt="Full-width black-and-white animated banner with square corners" width="100%">
 </p>
 
 <h1 align="center">Hi 👋, Imma Shady</h1>
