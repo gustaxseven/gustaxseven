@@ -73,7 +73,7 @@ My goal is simple: write clean code, build reliable software, and grow into a so
   <img src="https://raw.githubusercontent.com/gustaxseven/gustaxseven/output/profile-card.svg" alt="Estatísticas do perfil GitHub de gustaxseven, atualizadas automaticamente" width="100%" />
 </p>
 
-<h2 align="center"><img src="assets/activity-graph-icon.png" alt="" height="30"/> Activity Graph</h2>
+<h2 align="center"><sub><img src="assets/activity-graph-icon.png" alt="" height="30"/></sub> Activity Graph</h2>
 
 <p align="center">
   <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=gustaxseven&bg_color=1F242C&color=E6EDF3&line=3B82F6&point=58A6FF&area=true&hide_border=true&radius=16" alt="GitHub activity graph for gustaxseven"/>
