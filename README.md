@@ -85,7 +85,11 @@ My goal is simple: write clean code, build reliable software, and grow into a so
 <h2 align="center">⌘ Contribution Activity</h2>
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/39d353/gustaxseven" alt="GitHub contribution calendar for gustaxseven" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gustaxseven/gustaxseven/output/contribution-calendar-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gustaxseven/gustaxseven/output/contribution-calendar-light.svg">
+    <img src="https://raw.githubusercontent.com/gustaxseven/gustaxseven/output/contribution-calendar-light.svg" alt="GitHub contribution calendar for gustaxseven" width="100%" />
+  </picture>
 </p>
 
 <p align="center">

@@ -25,9 +25,10 @@ jobs:
           cache: npm
       - name: Install generator
         run: npm ci --no-audit --no-fund
-      - name: Generate and validate Pac-Man contribution graphs
+      - name: Generate and validate contribution graphs
         run: |
           python3 scripts/read-contributions.py > "$RUNNER_TEMP/contribution-days.json"
+          node scripts/generate-calendar.mjs "$RUNNER_TEMP/contribution-days.json"
           node scripts/generate-pacman.mjs "$RUNNER_TEMP/contribution-days.json"
       - name: Publish generated SVGs
         uses: crazy-max/ghaction-github-pages@v5.1.0
