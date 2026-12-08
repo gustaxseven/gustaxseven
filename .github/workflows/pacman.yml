@@ -30,6 +30,8 @@ jobs:
           python3 scripts/read-contributions.py > "$RUNNER_TEMP/contribution-days.json"
           node scripts/generate-calendar.mjs "$RUNNER_TEMP/contribution-days.json"
           node scripts/generate-pacman.mjs "$RUNNER_TEMP/contribution-days.json"
+          python3 scripts/read-profile-stats.py > "$RUNNER_TEMP/profile-stats.json"
+          node scripts/generate-profile-card.mjs "$RUNNER_TEMP/contribution-days.json" "$RUNNER_TEMP/profile-stats.json"
       - name: Publish generated SVGs
         uses: crazy-max/ghaction-github-pages@v5.1.0
         with:
