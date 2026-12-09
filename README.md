@@ -11,10 +11,13 @@ Desenvolvendo sistemas de back-end confiáveis, com arquitetura limpa e soluçõ
 </p>
 <h2 align="center"><sup><img src="./assets/about-me-icon.png" alt="Ícone em pixel art preto e branco" height="32" align="top" /></sup> Sobre mim</h2>
 <img align="right" hspace="0" src="./assets/about-eye-transparent.png" width="280" alt="Ilustração de olho em meio-tom preto e branco"/>
-**Shaddy**, na área — estudante do último ano de Engenharia da Computação, com foco em desenvolvimento back-end.
-Curto criar APIs escaláveis e prontas para produção com Python, e aprimorar continuamente meu conhecimento sobre sistemas back-end usados no mundo real.
-Atualmente, estou aprendendo **FastAPI, PostgreSQL, SQLAlchemy, Docker e Redis**, enquanto desenvolvo minhas habilidades de resolução de problemas com **Estruturas de Dados e Algoritmos**.
-Meu objetivo é simples: escrever código limpo, criar software confiável e me tornar um engenheiro de software que constrói sistemas duradouros.
+Seven na área! 👋 Sou um entusiasta do desenvolvimento de software, movido pela criatividade, curiosidade e vontade de transformar ideias em experiências digitais.
+
+Me identifico com a cultura Vibe Coding, explorando a combinação entre programação, Inteligência Artificial e ferramentas modernas para criar aplicações, experimentar conceitos e acelerar o desenvolvimento de projetos.
+
+Tenho interesse em Python, JavaScript, desenvolvimento web, APIs, bancos de dados e automação. Estou sempre explorando novas tecnologias, testando possibilidades e aprimorando minha capacidade de transformar ideias em produtos funcionais.
+
+Acredito que desenvolver vai além de dominar linguagens: envolve criatividade, pensamento lógico, experimentação e a capacidade de construir soluções a partir de uma simples ideia.
 <br clear="right"/>
  <h2 align="center"><img src="./assets/connect-icon.png" alt="Mãos se cumprimentando" height="32" align="top" /> Conecte-se</h2>
 <p align="center">
