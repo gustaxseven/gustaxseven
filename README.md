@@ -9,7 +9,7 @@
 <p align="center">
 Desenvolvendo sistemas de back-end confiáveis, com arquitetura limpa e soluções escaláveis.
 </p>
-<h2 align="center"><sup><img src="./assets/about-me-icon.png" alt="Ícone em pixel art preto e branco" height="32" align="top" /></sup> Sobre mim</h2>
+<h2 align="center"><img src="./assets/about-me-icon.png" alt="Ícone em pixel art preto e branco" height="32" align="top" /> Sobre mim</h2>
 <img align="right" hspace="0" src="./assets/about-eye-transparent.png" width="280" alt="Ilustração de olho em meio-tom preto e branco"/>
 Seven na área! 👋 Sou um entusiasta do desenvolvimento de software, movido pela criatividade, curiosidade e vontade de transformar ideias em experiências digitais.
 
