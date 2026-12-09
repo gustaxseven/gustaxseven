@@ -25,10 +25,6 @@ Acredito que desenvolver vai além de dominar linguagens: envolve criatividade, 
     <img src="https://skillicons.dev/icons?i=github" height="45" />
   </a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/kaif-qureshi-999457339">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="45" />
-  </a>
-  &nbsp;&nbsp;&nbsp;
   <a href="mailto:kaifqureshi3672@gmail.com">
     <img src="https://skillicons.dev/icons?i=gmail" height="45" />
   </a>
