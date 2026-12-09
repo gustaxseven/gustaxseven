@@ -21,11 +21,11 @@ Acredito que desenvolver vai além de dominar linguagens: envolve criatividade, 
 <br clear="right"/>
  <h2 align="center"><img src="./assets/connect-icon.png" alt="Mãos se cumprimentando" height="32" align="top" /> Conecte-se</h2>
 <p align="center">
-  <a href="https://github.com/midnightshady">
+  <a href="https://github.com/gustaxseven">
     <img src="https://skillicons.dev/icons?i=github" height="45" />
   </a>
   &nbsp;&nbsp;&nbsp;
-  <a href="mailto:kaifqureshi3672@gmail.com">
+  <a href="mailto:gustavohenriquesouza955@gmail.com">
     <img src="https://skillicons.dev/icons?i=gmail" height="45" />
   </a>
 </p>
