@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Fetch public GitHub profile metrics for the generated profile card."""
 import json
+import os
 import sys
 from datetime import datetime, timezone
 from urllib.request import Request, urlopen
@@ -10,13 +11,17 @@ API = "https://api.github.com"
 
 
 def get_json(path):
+    headers = {
+        "Accept": "application/vnd.github+json",
+        "User-Agent": "gustaxseven-profile-card/1.0",
+        "X-GitHub-Api-Version": "2022-11-28",
+    }
+    token = os.environ.get("GITHUB_TOKEN")
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
     request = Request(
         f"{API}/{path}",
-        headers={
-            "Accept": "application/vnd.github+json",
-            "User-Agent": "gustaxseven-profile-card/1.0",
-            "X-GitHub-Api-Version": "2022-11-28",
-        },
+        headers=headers,
     )
     with urlopen(request, timeout=30) as response:
         return json.load(response)
